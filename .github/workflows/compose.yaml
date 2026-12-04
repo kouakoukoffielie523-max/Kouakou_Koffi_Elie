@@ -1,1 +1,7 @@
-Fichier compose.yaml services:  web:    build: .    container_name: taches-web    ports:      - "8080:80" # Fichier .dockerignore .git .github tests
+Fichier compose.yaml services:  
+web:    
+    build: .    
+    container_name: taches-web    
+    ports:      
+    - "8080:80" 
+        .dockerignore .git .github tests
